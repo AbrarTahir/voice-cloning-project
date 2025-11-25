@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Real Voice Cloning</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Real Voice Cloning (Record Your Voice)</h1>
+
+    <!-- Recording -->
+    <div class="card">
+        <h3>Step 1: Record Your Voice (5–10 seconds)</h3>
+        <button id="recordBtn" onclick="toggleRecording()">🎤 Start Recording</button>
+        <p id="recordStatus">Not recording</p>
+    </div>
+
+    <!-- Text -->
+    <div class="card">
+        <h3>Step 2: Type Text</h3>
+        <textarea id="textInput" placeholder="Type something..."></textarea>
+        <button onclick="generateVoice()">Generate Voice</button>
+        <p id="status"></p>
+    </div>
+
+    <!-- Audio Output -->
+    <div class="card">
+        <h3>Output</h3>
+        <audio id="audioPlayer" controls></audio>
+    </div>
+
+</div>
+
+<script src="/static/js/script.js"></script>
+
+</body>
+</html>

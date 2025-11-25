@@ -1,0 +1,31 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.pdb
+*.log
+*.sqlite3
+
+# Virtual environment
+.venv/
+
+# Flask specific
+instance/
+*.env
+
+# Output folders
+outputs/
+voice_samples/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch / TTS models
+*.pt
+*.pth
+*.bin
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
